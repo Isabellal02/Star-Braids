@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Star Braids - Início</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rock+Salt&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo-container">
+      <img src="logo.jpeg" alt="Logo Star Braids" />
+      <div class="logo-text">Star Braids</div>
+    </div>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="agendamento.html">Agendamento</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="login.html">Painel</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="image-column left-column">
+      <div class="circle-image">
+        <img src="Trança 01.jpeg" alt="Trança 1" />
+      </div>
+      <div class="circle-image">
+        <img src="Trança 02.jpeg" alt="Trança 2" />
+      </div>
+      <div class="circle-image">
+        <img src="Trança 03.jpeg" alt="Trança 3" />
+      </div>
+    </div>
+    <div class="image-column right-column">
+      <div class="circle-image">
+        <img src="Trança 04.jpeg" alt="Trança 4" />
+      </div>
+      <div class="circle-image">
+        <img src="Trança 05.jpeg" alt="Trança 5" />
+      </div>
+      <div class="circle-image">
+        <img src="Trança 06.jpeg" alt="Trança 6" />
+      </div>
+    </div>
+  </main>
+
+  <div class="botao-agendar">
+    <a href="agendamento.html">Agende Agora</a>
+  </div>
+
+  <div class="redes-sociais">
+    <a href="https://wa.me/5561991584077" target="_blank">
+      <img src="whatsapp.png" alt="WhatsApp" class="icone-social">
+    </a>
+    <a href="https://www.instagram.com/statbraids" target="_blank">
+      <img src="instagram.png" alt="Instagram" class="icone-social">
+    </a>
+  </div>
+
+  <footer>
+    &copy; 2025 Star Braids
+  </footer>
+
+  <!-- Input de arquivo invisível -->
+  <input type="file" id="excelFile" accept=".xlsx,.xls" style="display:none;">
+
+  <!-- Biblioteca XLSX e script.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script src="script.js"></script>
+
+  <!-- Script para revelar input com tecla secreta e esconder após carregar -->
+  <script>
+    const excelInput = document.getElementById("excelFile");
+
+    // Ativar input com tecla secreta Ctrl + Shift + E
+    document.addEventListener("keydown", function(e) {
+      if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === "e") {
+        if (excelInput.style.display === "none") {
+          excelInput.style.display = "block";
+          excelInput.style.position = "fixed";
+          excelInput.style.bottom = "10px";
+          excelInput.style.right = "10px";
+          excelInput.style.opacity = "1";
+          excelInput.style.width = "140px";
+          excelInput.style.height = "30px";
+          excelInput.style.zIndex = "1000";
+          excelInput.title = "Carregar planilha (somente para o dono do salão)";
+          excelInput.focus();
+          alert("Input de planilha ativado! Agora selecione o arquivo.");
+        }
+      }
+    });
+
+    // Ocultar automaticamente após carregar a planilha
+    excelInput.addEventListener("change", function() {
+      setTimeout(() => {
+        excelInput.style.display = "none";
+        alert("Planilha carregada com sucesso! Input escondido novamente.");
+      }, 500); // meio segundo para garantir leitura antes de esconder
+    });
+  </script>
+
+</body>
+</html>

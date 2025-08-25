@@ -1,0 +1,53 @@
+body {
+  font-family: 'Rock Salt', cursive;
+  background-color: #1a0d3a;
+  background-image: radial-gradient(white 1px, transparent 1px),
+                    radial-gradient(silver 1px, transparent 1px);
+  background-size: 40px 40px;
+  color: #f0e6ff;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #1f0a3a;
+  padding: 20px;
+  text-align: center;
+  color: #bf94ff;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.6);
+}
+
+h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+section {
+  padding: 30px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+  background-color: #1f1f1f;
+  color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #444;
+  text-align: left;
+}
+
+th {
+  background-color: #5a189a;
+  color: #fff;
+}
+
+tr:hover {
+  background-color: #3d0066;
+}

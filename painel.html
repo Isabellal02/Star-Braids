@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel Administrativo - Star Braids</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rock+Salt&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .painel-container {
+      max-width: 600px;
+      margin: 80px auto;
+      background-color: #2b1a63cc;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 0 25px #bf94ff77;
+      backdrop-filter: blur(6px);
+      text-align: center;
+    }
+
+    .painel-titulo {
+      color: #bf94ff;
+      font-size: 2em;
+      margin-bottom: 30px;
+    }
+
+    .painel-descricao {
+      color: #fff;
+      font-size: 1.1em;
+      line-height: 1.6;
+      margin-bottom: 40px;
+    }
+
+    .opcoes-painel {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .opcao-btn {
+      display: block;
+      background: linear-gradient(45deg, #bf94ff, #9d6ede);
+      color: white;
+      padding: 15px 25px;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      font-size: 1.1em;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .opcao-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(191, 148, 255, 0.4);
+    }
+
+    .opcao-btn.secundario {
+      background: linear-gradient(45deg, #5a189a, #3d0066);
+    }
+
+    .info-acesso {
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      border-radius: 10px;
+      margin-top: 30px;
+    }
+
+    .info-acesso h3 {
+      color: #bf94ff;
+      margin-bottom: 15px;
+    }
+
+    .info-acesso p {
+      color: #fff;
+      font-size: 0.9em;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 768px) {
+      .painel-container {
+        margin: 40px 20px;
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-container">
+      <img src="logo.jpeg" alt="Logo Star Braids" />
+      <div class="logo-text">Star Braids</div>
+    </div>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="agendamento.html">Agendamento</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="painel.html">Painel</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="painel-container">
+      <h1 class="painel-titulo">Painel Administrativo</h1>
+      
+      <p class="painel-descricao">
+        Bem-vinda ao painel administrativo do Star Braids. Aqui você pode gerenciar agendamentos, 
+        configurar horários e acessar todas as funcionalidades administrativas do sistema.
+      </p>
+
+      <div class="opcoes-painel">
+        <a href="login.html" class="opcao-btn">
+          🔐 Fazer Login
+        </a>
+        
+        <a href="Admin/admin.html" class="opcao-btn secundario">
+          📊 Visualizar Agendamentos
+        </a>
+        
+        <a href="agendamento.html" class="opcao-btn secundario">
+          📅 Novo Agendamento
+        </a>
+      </div>
+
+      <div class="info-acesso">
+        <h3>Informações de Acesso</h3>
+        <p>
+          <strong>Para administradores:</strong> Use o botão "Fazer Login" para acessar todas as funcionalidades administrativas.
+        </p>
+        <p>
+          <strong>Para visualização rápida:</strong> Use "Visualizar Agendamentos" para ver os agendamentos sem fazer login.
+        </p>
+        <p>
+          <strong>Gerenciamento de horários:</strong> Use a planilha Excel fornecida para configurar os horários semanais disponíveis.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Star Braids
+  </footer>
+
+</body>
+</html>
+

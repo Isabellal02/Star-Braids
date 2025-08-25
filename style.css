@@ -1,0 +1,262 @@
+/* Importa a fonte Rock Salt do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Rock+Salt&display=swap');
+
+body {
+  margin: 0;
+  background-color: #000000; /* fundo preto */
+  background-image: url('fundo.jpeg');
+  background-repeat: no-repeat;
+  background-size: 50%;          /* reduz proporcionalmente */
+  background-position: center 10%; /* imagem um pouco para cima e centralizada */
+  font-family: 'Rock Salt', cursive; /* fonte pixação para o corpo */
+  color: #f0e6ff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header mantém layout flex */
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 10px 20px;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-container img {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%; /* logo pequena e redonda */
+  margin-right: 10px;
+}
+
+/* Logo-text já tinha Rock Salt, mantido */
+.logo-text {
+  font-family: 'Rock Salt', cursive;
+  font-size: 2em;
+  color: #fff;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.image-column {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  align-items: center;
+  padding: 0;
+}
+
+/* Centralizar colunas lateralmente */
+.left-column {
+  justify-content: flex-start;
+  margin-left: 2rem;
+}
+
+.right-column {
+  justify-content: flex-start;
+  margin-right: 2rem;
+}
+
+.circle-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #ddd;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.circle-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.circle-image:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px 5px rgba(255, 255, 255, 0.8);
+}
+
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+  .image-column {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0;
+  }
+  .circle-image {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+.botao-agendar {
+  text-align: center;
+  margin-top: 3cm;
+}
+
+.botao-agendar a {
+  display: inline-block;
+  background-color: #007bff;
+  color: #fff;
+  padding: 15px 30px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 1.2em;
+  font-weight: bold;
+  font-family: 'Rock Salt', cursive; /* Botão também com fonte pixação */
+}
+
+.redes-sociais {
+  text-align: center;
+  margin-top: 5cm;
+  padding-bottom: 20px;
+}
+
+.icone-social {
+  width: 40px;
+  height: 40px;
+  margin: 0 10px;
+}
+
+/* Estilos para o painel de login centralizado */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+  padding: 20px;
+}
+
+.login-container h2 {
+  color: #bf94ff;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.5em;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.login-container form {
+  background-color: #2b1a63cc;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 30px #bf94ff77;
+  backdrop-filter: blur(10px);
+  width: 100%;
+  max-width: 400px;
+  border: 2px solid #bf94ff44;
+}
+
+.login-container label {
+  display: block;
+  margin: 20px 0 8px;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 8px;
+  border: 2px solid #bf94ff44;
+  margin-bottom: 15px;
+  font-size: 1rem;
+  background-color: rgba(255,255,255,0.9);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  box-sizing: border-box;
+}
+
+.login-container input:focus {
+  outline: none;
+  border-color: #bf94ff;
+  box-shadow: 0 0 10px #bf94ff55;
+}
+
+.login-container button {
+  width: 100%;
+  background: linear-gradient(135deg, #bf94ff, #a56cfb);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.login-container button:hover {
+  background: linear-gradient(135deg, #a56cfb, #8b4fd9);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(191, 148, 255, 0.4);
+}
+
+.login-container button:active {
+  transform: translateY(0);
+}
+
+.error-msg {
+  color: #ff6b6b;
+  text-align: center;
+  margin-top: 15px;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: rgba(255, 107, 107, 0.1);
+  border: 1px solid rgba(255, 107, 107, 0.3);
+}
+
+footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 1em 0;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}

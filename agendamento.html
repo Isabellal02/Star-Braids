@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agendamento - Star Braids</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background-color: #2b1a63cc;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px #bf94ff77;
+      backdrop-filter: blur(6px);
+    }
+
+    .container h2 {
+      color: #bf94ff;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    label {
+      display: block;
+      margin: 15px 0 5px;
+      color: #fff;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: none;
+      margin-bottom: 10px;
+      font-size: 1rem;
+    }
+
+    button {
+      width: 100%;
+      background-color: #bf94ff;
+      color: #fff;
+      font-weight: bold;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #a56cfb;
+    }
+
+    #resposta {
+      margin-top: 15px;
+      font-weight: bold;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-container">
+      <img src="logo.jpeg" alt="Logo Star Braids" />
+      <div class="logo-text">Star Braids</div>
+    </div>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="agendamento.html">Agendamento</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="login.html">Painel</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <h2>Agende seu horário</h2>
+      <form id="agendamentoForm">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="telefone">Telefone:</label>
+        <input type="tel" id="telefone" name="telefone" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="servico">Serviço:</label>
+        <select id="servico" name="servico" required>
+          <option value="">Selecione</option>
+          <option value="Box Braids">Box Braids</option>
+          <option value="Twists">Twists</option>
+          <option value="Crochet Braids">Crochet Braids</option>
+          <option value="Knotless">Knotless</option>
+        </select>
+
+        <label for="data">Data:</label>
+        <input type="date" id="data" name="data" required>
+
+        <label for="horario">Horário:</label>
+        <select id="horario" name="horario" required>
+          <option value="">Selecione uma data primeiro</option>
+        </select>
+
+        <label for="observacao">Observações:</label>
+        <textarea id="observacao" name="observacao" rows="3" placeholder="Ex: Prefiro horário pela manhã..."></textarea>
+
+        <button type="submit">Agendar</button>
+        <div id="resposta"></div>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Star Braids
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
